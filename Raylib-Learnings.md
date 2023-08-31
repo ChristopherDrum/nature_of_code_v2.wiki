@@ -1,5 +1,5 @@
-#How to simulate "low resolution" graphics
+# How to simulate "low resolution" graphics
 
-#Getting virtual mouse coordinates
+# Getting virtual mouse coordinates
 
-#Integrating RayGUI with low-res graphics
+# Integrating RayGUI with low-res graphics
